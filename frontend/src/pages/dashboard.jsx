@@ -17,7 +17,7 @@ function Dashboard(){
     }) 
     const checkendpoint = async ()=>{
         const response = await API.get("/api/get");
-        console.log(response.data);
+        console.log(response.data,response.message);
     }
 
     return(
